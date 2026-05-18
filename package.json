@@ -1,0 +1,12 @@
+{
+  "name": "patient-health-record-system",
+  "version": "1.0.0",
+  "description": "Beginner-friendly linked list symmetry check",
+  "main": "src/healthRecord.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.0.0"
+  }
+}
